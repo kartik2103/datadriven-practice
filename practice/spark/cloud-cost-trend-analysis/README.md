@@ -2,7 +2,7 @@
 
 *Cost trends across billing periods.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/cloud_cost_trend_analysis)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/cloud_cost_trend_analysis)
 
 ## How it went
 
