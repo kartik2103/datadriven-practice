@@ -2,7 +2,7 @@
 
 *Only the top few clear the bar.*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/bronze_medal)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/bronze_medal)
 
 ## How it went
 
