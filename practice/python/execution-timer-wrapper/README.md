@@ -2,7 +2,7 @@
 
 *Function wrapped with a timer. Duration captured on exit.*
 
-[Python · Medium · on DataDriven](https://datadriven.io/problems/execution_timer_wrapper)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/execution_timer_wrapper)
 
 ## How it went
 
