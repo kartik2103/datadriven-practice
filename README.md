@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sleek_heron_7029), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-11-18 |
+| [On the Clock](./practice/python/on-the-clock) | Python | Hard | 2026-11-18 |
 | [Above the Rest](./practice/spark/above-the-rest) | Spark | Medium | 2026-11-17 |
 | [The Unmatched](./practice/spark/the-unmatched) | Spark | Easy | 2026-11-17 |
 | [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-17 |
