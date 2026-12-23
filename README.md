@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sleek_heron_7029), committ
 | [Execution Timer Wrapper](./practice/python/execution-timer-wrapper) | Python | Hard | 2026-11-18 |
 | [Above Average](./practice/spark/above-average) | Spark | Medium | 2026-11-17 |
 | [The Row Count Surprise](./practice/spark/the-row-count-surprise) | Spark | Easy | 2026-11-17 |
-| [Cloud Cost Trend Analysis](./practice/spark/cloud-cost-trend-analysis) | Spark | Medium | 2026-11-17 |
+| [Shifting Clouds](./practice/spark/shifting-clouds) | Spark | Medium | 2026-11-17 |
 | [Bargains and Budget-Busters](./practice/spark/bargains-and-budget-busters) | Spark | Hard | 2026-11-17 |
 | [Rock Bottom](./practice/spark/rock-bottom) | Spark | Medium | 2026-11-16 |
 | [Bronze Medal](./practice/spark/bronze-medal) | Spark | Medium | 2026-11-16 |
